@@ -43,17 +43,28 @@
 // export default App;
 
 
-import { MemoizedUserList } from "./components/MemoizedUserList";
-import { sampleUsers } from "./data/sampleUsers";
+// import { MemoizedUserList } from "./components/MemoizedUserList";
+// import { sampleUsers } from "./data/sampleUsers";
+
+// function App() {
+//   return (
+//     <div>
+//       <MemoizedUserList users={sampleUsers} />
+//     </div>
+//   );
+// }
+
+// export default App;
+
+
+import {ResizeObserverDemo} from "./components/ResizeObserverDemo";
 
 function App() {
   return (
     <div>
-      <MemoizedUserList users={sampleUsers} />
+      <ResizeObserverDemo />
     </div>
   );
 }
 
 export default App;
-
-
